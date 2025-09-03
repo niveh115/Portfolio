@@ -1,0 +1,121 @@
+{
+  "featured": [
+    {
+      "id": "ascendos",
+      "title": "Ascendos",
+      "description": "Personal growth application focused on self-improvement and goal tracking.",
+      "status": "completed",
+      "icon": "🏔️",
+      "gradient": "from-purple-500/20 to-pink-500/20",
+      "githubUrl": "https://github.com/niveh115/personal-growth-app-2025",
+      "technologies": [
+        {
+          "name": "React",
+          "color": "purple"
+        },
+        {
+          "name": "Node.js",
+          "color": "blue"
+        },
+        {
+          "name": "MongoDB",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "id": "trello-clone",
+      "title": "Trello Clone",
+      "description": "A collaborative project management tool with drag-and-drop functionality.",
+      "status": "in-progress",
+      "icon": "📋",
+      "gradient": "from-cyan-500/20 to-blue-500/20",
+      "githubUrl": null,
+      "technologies": [
+        {
+          "name": "React",
+          "color": "purple"
+        },
+        {
+          "name": "TypeScript",
+          "color": "blue"
+        },
+        {
+          "name": "PostgreSQL",
+          "color": "green"
+        }
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "ascendos",
+      "title": "Ascendos",
+      "description": "Personal growth application focused on self-improvement and goal tracking.",
+      "status": "completed",
+      "icon": "🏔️",
+      "gradient": "from-purple-500/20 to-pink-500/20",
+      "githubUrl": "https://github.com/niveh115/personal-growth-app-2025",
+      "technologies": [
+        {
+          "name": "React",
+          "color": "purple"
+        },
+        {
+          "name": "Node.js",
+          "color": "blue"
+        },
+        {
+          "name": "MongoDB",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "id": "recipes-project",
+      "title": "Recipes Project",
+      "description": "Collaborative recipe sharing platform built with Shalev Kehaty.",
+      "status": "completed",
+      "icon": "🍳",
+      "gradient": "from-orange-500/20 to-red-500/20",
+      "githubUrl": "https://github.com/ShalevKehaty/RecipesProject",
+      "technologies": [
+        {
+          "name": "React",
+          "color": "purple"
+        },
+        {
+          "name": "Express.js",
+          "color": "blue"
+        },
+        {
+          "name": "PostgreSQL",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "id": "trello-clone",
+      "title": "Trello Clone",
+      "description": "A collaborative project management tool with drag-and-drop functionality.",
+      "status": "in-progress",
+      "icon": "📋",
+      "gradient": "from-cyan-500/20 to-blue-500/20",
+      "githubUrl": null,
+      "technologies": [
+        {
+          "name": "React",
+          "color": "purple"
+        },
+        {
+          "name": "TypeScript",
+          "color": "blue"
+        },
+        {
+          "name": "PostgreSQL",
+          "color": "green"
+        }
+      ]
+    }
+  ]
+}

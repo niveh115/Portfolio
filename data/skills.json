@@ -1,0 +1,74 @@
+{
+  "categories": [
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "icon": "monitor",
+      "color": "purple",
+      "gradient": "from-purple-500 to-pink-500",
+      "hoverGradient": "from-purple-500/5 to-pink-500/5",
+      "skills": [
+        {
+          "name": "HTML",
+          "emoji": "🌐",
+          "description": "Semantic markup and structure"
+        },
+        {
+          "name": "CSS",
+          "emoji": "🎨",
+          "description": "Styling and responsive design"
+        },
+        {
+          "name": "React",
+          "emoji": "⚛️",
+          "description": "Component-based UI development"
+        },
+        {
+          "name": "TypeScript",
+          "emoji": "📘",
+          "description": "Type-safe JavaScript development"
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "icon": "server",
+      "color": "cyan",
+      "gradient": "from-cyan-500 to-blue-500",
+      "hoverGradient": "from-cyan-500/5 to-blue-500/5",
+      "skills": [
+        {
+          "name": "Node.js",
+          "emoji": "🟢",
+          "description": "Server-side JavaScript runtime"
+        },
+        {
+          "name": "Express.js",
+          "emoji": "🚀",
+          "description": "Web application framework"
+        }
+      ]
+    },
+    {
+      "id": "database",
+      "title": "Database",
+      "icon": "database",
+      "color": "green",
+      "gradient": "from-green-500 to-emerald-500",
+      "hoverGradient": "from-green-500/5 to-emerald-500/5",
+      "skills": [
+        {
+          "name": "PostgreSQL",
+          "emoji": "🐘",
+          "description": "Relational database management"
+        },
+        {
+          "name": "MongoDB",
+          "emoji": "🍃",
+          "description": "NoSQL document database"
+        }
+      ]
+    }
+  ]
+}
